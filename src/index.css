@@ -1,0 +1,30 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+html,
+body,
+#root {
+  min-height: 100%;
+}
+
+body {
+  margin: 0;
+  background: #050814;
+  color: #fff;
+  font-family: Inter, Segoe UI, system-ui, sans-serif;
+  -webkit-font-smoothing: antialiased;
+}
+
+.external-system-page {
+  background: #f4f6fc;
+  color: #607092;
+}
+
+input:-webkit-autofill,
+input:-webkit-autofill:hover,
+input:-webkit-autofill:focus {
+  -webkit-text-fill-color: #fff;
+  transition: background-color 9999s ease-out;
+  box-shadow: 0 0 0 1000px #141a33 inset;
+}
